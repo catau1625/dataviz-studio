@@ -151,6 +151,19 @@ export function UploadZone({ onData }: UploadZoneProps) {
             </div>
           ))}
         </div>
+
+        <p className="mt-14 text-center text-xs text-muted-foreground">
+          Un proyecto de{' '}
+          <a
+            href="https://katanacreacionesweb.cl"
+            target="_blank"
+            rel="noopener"
+            className="font-medium text-primary underline underline-offset-4 hover:opacity-80"
+          >
+            Katana Creaciones Web
+          </a>
+          {' '}⚔️
+        </p>
       </div>
     </main>
   );

@@ -1,4 +1,4 @@
-import { BarChart3, FileSpreadsheet, RotateCcw } from 'lucide-react';
+import { BarChart3, ExternalLink, FileSpreadsheet, RotateCcw } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import type { ParsedCsv } from '@/types';
 
@@ -22,12 +22,23 @@ export function TopBar({ data, onReset }: TopBarProps) {
           </span>
         )}
       </div>
-      {data && (
-        <Button variant="outline" size="sm" onClick={onReset}>
-          <RotateCcw className="mr-2 h-4 w-4" aria-hidden />
-          Nuevo dataset
-        </Button>
-      )}
+      <div className="flex items-center gap-2">
+        <a
+          href="https://katanacreacionesweb.cl"
+          target="_blank"
+          rel="noopener"
+          className="flex items-center gap-1.5 rounded-md px-2 py-1 text-xs text-muted-foreground transition-colors hover:text-primary"
+        >
+          <span className="hidden sm:inline">Katana Creaciones Web</span>
+          <ExternalLink className="h-3.5 w-3.5" aria-hidden />
+        </a>
+        {data && (
+          <Button variant="outline" size="sm" onClick={onReset}>
+            <RotateCcw className="mr-2 h-4 w-4" aria-hidden />
+            Nuevo dataset
+          </Button>
+        )}
+      </div>
     </header>
   );
 }
